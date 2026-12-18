@@ -103,6 +103,8 @@ Every page contains: a keyword-led **H1**; a 40-60 word **quick answer** (featur
 | No placeholders, no prices, no banned words (e.g. "cheap", "miracle", "guaranteed") | ✅ |
 | Word counts within target | Pillar 2,834 · S1 1,714 · S2 1,540 · S3 1,602 · S4 1,398 · S5 1,492 |
 | Structured data generated | 7 JSON-LD files in [`schema/`](schema/) |
+| Every salon claim traced to a public source (`python scripts/verify_claims.py clients/the-shvet-salon`) | **18 claims · 34 verbatim evidence quotes · 0 failures** - see [`research/evidence/`](research/evidence/) |
+| Automated tests (`python -m unittest discover -s tests`) | **18 tests** - real content passes, 12 deliberate breakages are rejected, a link/anchor audit passes; also run by CI |
 
 The linter was also *mutation-tested*: deliberately inserting a price, a broken anchor, a placeholder, an over-long title and a skipped heading each produced the expected error.
 
@@ -110,7 +112,7 @@ The linter was also *mutation-tested*: deliberately inserting a price, a broken 
 
 ## 7. What happens next
 
-1. **Owner review** (30 minutes) - confirm the items in [facts to verify](../../docs/06-facts-to-verify.md): address, hours, bridal/trial availability, academy fees and certificate, stylist bio.
+1. **Owner review** (30 minutes) - confirm the items in [facts to verify](../../docs/06-facts-to-verify.md) - **start with section 0: the stylist's name and the street address (neither is published anywhere we could reach), and the 18+ vs 14+ years conflict** - then hours, bridal/trial availability, academy fees and certificate, stylist bio.
 2. **Run the free keyword checks** (45 minutes) - Google Autosuggest, People Also Ask, Google Trends, AnswerThePublic - and update the FAQs.
 3. **Publish in the recommended order**, add the JSON-LD, and submit URLs in Search Console.
 4. **Review at 4, 8 and 12 weeks** using the measurement plan; refresh the wedding page before the next season.
@@ -124,6 +126,7 @@ The linter was also *mutation-tested*: deliberately inserting a price, a broken 
 |---|---|
 | [`prompts/`](../../prompts/) | The reusable 12-prompt system |
 | [`clients/the-shvet-salon/`](.) | Brief, research, content, schema |
-| [`docs/`](../../docs/) | Methodology, reuse guide, QA checklist, local SEO playbook, facts to verify |
-| [`scripts/`](../../scripts/) | Linter, schema generator, pack builder |
+| [`docs/`](../../docs/) | Methodology, reuse guide, QA checklist, local SEO playbook, facts to verify, [worked example](../../docs/07-worked-example-the-shvet-salon.md) |
+| [`scripts/`](../../scripts/) | Linter, claim verifier, schema generator, pack builder |
+| [`tests/`](../../tests/) | 18 tests, run by CI |
 | [`deliverables/`](../../deliverables/) | The same pack as a shareable PDF |

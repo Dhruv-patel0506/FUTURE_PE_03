@@ -45,6 +45,11 @@ def load_brief(client: Path) -> dict:
     return yaml.safe_load(m.group(1)) if m else {}
 
 
+def known(v) -> bool:
+    """A brief value counts as known only if it is non-empty and not the literal UNKNOWN."""
+    return bool(v) and str(v).strip().upper() != "UNKNOWN"
+
+
 def e164(phone: str) -> str | None:
     digits = re.sub(r"\D", "", phone or "")[-10:]
     return f"+91{digits}" if len(digits) == 10 else None
@@ -65,13 +70,20 @@ def local_business(brief: dict, site_url: str | None) -> dict:
             "addressLocality": brief.get("city"),
             "addressRegion": "Gujarat",
             "addressCountry": "IN",
-            # streetAddress / postalCode intentionally omitted: UNKNOWN in the brief
+            # streetAddress / postalCode are added below only when the owner has confirmed them
         },
         "areaServed": {"@type": "City", "name": brief.get("city")},
         "sameAs": same_as,
     }
+    if known(brief.get("street_address")):
+        node["address"]["streetAddress"] = brief["street_address"]
+    if known(brief.get("postal_code")):
+        node["address"]["postalCode"] = str(brief["postal_code"])
+    website = (brief.get("handle_or_website") or {}).get("website")
     if site_url:
         node["url"] = site_url
+    elif known(website) and str(website).startswith("http"):
+        node["url"] = str(website).split()[0].strip('"')
     return {k: v for k, v in node.items() if v}
 
 
@@ -89,6 +101,12 @@ def faq_pairs(body: str) -> list[tuple[str, str]]:
 def article_graph(fm: dict, body: str, brief: dict, site_url: str | None) -> dict:
     h1 = HEADING_RE.search(body).group(2)
     org = {"@type": "Organization", "name": brief.get("business_name")}
+    stylist = brief.get("lead_stylist") or {}
+    author = org
+    if known(stylist.get("name")):      # real person byline only when the owner has supplied the name
+        author = {"@type": "Person", "name": stylist["name"], "worksFor": org}
+        if known(stylist.get("role")):
+            author["jobTitle"] = stylist["role"]
     post = {
         "@type": "BlogPosting",
         "headline": h1,
@@ -97,7 +115,7 @@ def article_graph(fm: dict, body: str, brief: dict, site_url: str | None) -> dic
         "inLanguage": "en-IN",
         "dateModified": str(fm["last_reviewed"]),
         # datePublished: set at go-live (the repo cannot know the publish date)
-        "author": org,
+        "author": author,
         "publisher": org,
         "about": {"@type": "Thing", "name": fm["primary_keyword"]},
     }

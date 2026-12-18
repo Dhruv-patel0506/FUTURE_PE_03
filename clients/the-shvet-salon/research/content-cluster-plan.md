@@ -21,6 +21,7 @@ flowchart TD
     S5 --> P
     S1 -. "frizz after colour?" .-> S2
     S2 -. "colour + smoothing" .-> S1
+    S4 -. "frizz vs curls" .-> S2
     S5 -. "learn balayage" .-> S1
 ```
 
@@ -62,7 +63,7 @@ flowchart TD
 | S2 | "balayage" | S1 | Smoothing + colour sequencing |
 | S5 | "balayage" | S1 | Academy teaches balayage → proof by example |
 | S3 | - | (pillar only) | Keeps the booking funnel simple |
-| S4 | - | (pillar only) | Same |
+| S4 | "hair botox" | S2 | Smoothing treatments can change how curls form |
 
 **Orphan check:** every page has ≥ 1 inbound link from the pillar and the pillar has 5 inbound links from the spokes. ✅
 

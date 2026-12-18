@@ -15,9 +15,25 @@ handle_or_website:
   instagram: "https://www.instagram.com/theshvetsalon/"
   academy_instagram: "@theshvetacademy"
   link_hub: "https://linktr.ee/theshvetsalon"      # lists: rate card, book appointment, Google review link, Facebook, Instagram, "our website"
-  website: UNKNOWN                                  # "Our website" is on the Linktree; exact URL not captured
+  website: "https://shvetsalon.in/"                 # from the ACADEMY's Instagram bio link; could not be fetched from the research environment -> owner to confirm it is live
 phone_public: "79-84804559 (+91 7984804559)"        # published in IG bio and captions
 address_public: "Nizampura, Vadodara"               # published in IG bio; street address UNKNOWN
+street_address: UNKNOWN                             # REQUIRED before publishing (see docs/06-facts-to-verify.md, item A2)
+postal_code: UNKNOWN
+instagram_location_pin:                             # LEAD ONLY - a map pin on a post, not a postal address
+  name: "The Shvet Salon"
+  lat: 22.302930
+  lng: 73.197460
+  source: "post:DbXIeW0zczi (research/evidence/source-snapshot-2026-12-18.json)"
+  status: "unconfirmed - owner to confirm the postal address and Google Maps pin"
+lead_stylist:                                       # REQUIRED for author bylines / Person schema (item A1)
+  name: UNKNOWN
+  role: UNKNOWN                                     # e.g. founder & lead colourist
+  bio: UNKNOWN
+  credentials_claimed:                              # statements found in public sources - not yet confirmed by the owner
+    - "Matrix Hair Color Transformer 2026 winner, Highlights, Bangkok (claims-register C05)"
+    - "Raaga Professional Skin Expert zonal winner 2026 (C07)"
+    - "Academy bio: 14+ yrs experience, 'Trained 22k+ student @L'O'rèal India', 'Best technical educator in 2015, Paris' (C98/C99 - unverified, conflicts with the '18+ years' in C09)"
 city: "Vadodara"                                    # also known as Baroda
 neighbourhood: "Nizampura"
 nearby_areas: UNKNOWN                               # do not list areas in content until the owner confirms

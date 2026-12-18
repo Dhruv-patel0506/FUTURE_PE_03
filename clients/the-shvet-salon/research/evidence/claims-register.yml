@@ -1,0 +1,211 @@
+# Claims register - every salon-specific statement in the articles, traced to a verbatim public source.
+#
+# Verified automatically by:  python scripts/verify_claims.py clients/the-shvet-salon
+#   1. each `evidence.quote` must appear verbatim in source-snapshot-2026-12-18.json
+#   2. each `used_in.phrase` must appear in the named article (markdown emphasis ignored)
+#   3. every "sensitive" token (awards, numbers, brands) found in an article must be covered by a claim
+#
+# status:  salon-statement  = the salon's own public statement (attributed as such in the text)
+#          owner-confirm    = also listed in docs/06-facts-to-verify.md for the owner to confirm
+# Source ids: ig:theshvetsalon (bio) | ig:theshvetacademy (bio) | linktree | post:<shortcode>
+#             (post url = https://www.instagram.com/p/<shortcode>/)
+
+claims:
+  - id: C01
+    claim: "Unisex salon offering hair, skin and makeup"
+    status: salon-statement
+    evidence:
+      - {source: "ig:theshvetsalon", quote: "Unisex Salon"}
+      - {source: "ig:theshvetsalon", quote: "Hair | Skin | Makeup"}
+    used_in:
+      - {file: "content/pillar-best-salon-in-vadodara.md", phrase: "unisex salon in Nizampura, Vadodara offering hair, skin and makeup"}
+
+  - id: C02
+    claim: "Balayage specialism"
+    status: salon-statement
+    evidence:
+      - {source: "ig:theshvetsalon", quote: "Balayage Expert"}
+    used_in:
+      - {file: "content/pillar-best-salon-in-vadodara.md", phrase: "specialises in balayage"}
+      - {file: "content/supporting/01-balayage-in-vadodara.md", phrase: "balayage specialist"}
+
+  - id: C03
+    claim: "Located in Nizampura, Vadodara"
+    status: salon-statement
+    evidence:
+      - {source: "ig:theshvetsalon", quote: "NIZAMPURA,VADODARA"}
+      - {source: "post:Dg_1PjaIisX", quote: "Nizampura, Vadodara"}
+    used_in:
+      - {file: "content/pillar-best-salon-in-vadodara.md", phrase: "Nizampura, Vadodara, Gujarat"}
+      - {file: "content/supporting/05-hairdressing-course-in-vadodara.md", phrase: "located in Nizampura, Vadodara"}
+
+  - id: C04
+    claim: "Public phone number 79-84804559"
+    status: salon-statement
+    evidence:
+      - {source: "ig:theshvetsalon", quote: "7984804559"}
+      - {source: "post:Dg_1PjaIisX", quote: "79-84804559"}
+    used_in:
+      - {file: "content/pillar-best-salon-in-vadodara.md", phrase: "79-84804559"}
+      - {file: "content/supporting/03-wedding-makeup-in-vadodara.md", phrase: "79-84804559"}
+
+  - id: C05
+    claim: "Stylist is Matrix Hair Color Transformer 2026 winner (Highlights, Bangkok)"
+    status: salon-statement
+    evidence:
+      - {source: "post:DbXIeW0zczi", quote: "crowned the Matrix Hair Color Transformer 2026 Winner in Bangkok"}
+      - {source: "ig:theshvetsalon", quote: "MHT winner Highlights 2026 Bangkok"}
+    used_in:
+      - {file: "content/pillar-best-salon-in-vadodara.md", phrase: "Matrix Hair Color Transformer 2026 winner in the Highlights category at the finals in Bangkok"}
+      - {file: "content/supporting/01-balayage-in-vadodara.md", phrase: "Matrix Hair Color Transformer 2026 winner (Highlights, Bangkok)"}
+      - {file: "content/supporting/05-hairdressing-course-in-vadodara.md", phrase: "Matrix Hair Color Transformer 2026 winner (Highlights, Bangkok)"}
+
+  - id: C06
+    claim: "Competition scale as the salon states it: 150 finalists from 50,000+ entries"
+    status: salon-statement
+    evidence:
+      - {source: "post:DbXIeW0zczi", quote: "Out of 50,000+ Hair Transformer entries and 150 incredible finalists"}
+    used_in:
+      - {file: "content/pillar-best-salon-in-vadodara.md", phrase: "150 finalists chosen from more than 50,000 entries"}
+      - {file: "content/supporting/01-balayage-in-vadodara.md", phrase: "150 finalists chosen from more than 50,000 entries"}
+
+  - id: C07
+    claim: "Raaga Professional Skin Expert - Zonal Winner 2026"
+    status: salon-statement
+    evidence:
+      - {source: "post:DdDY0iJNH9d", quote: "Skin Expert by @raagaprofessional"}
+      - {source: "post:DdDY0iJNH9d", quote: "Zonal Winner 2026"}
+    used_in:
+      - {file: "content/pillar-best-salon-in-vadodara.md", phrase: "Skin Expert zonal title 2026 with Raaga Professional"}
+      - {file: "content/supporting/05-hairdressing-course-in-vadodara.md", phrase: "Raaga Professional Skin Expert zonal winner 2026"}
+
+  - id: C08
+    claim: "Academy runs a 2-Month Professional Hairdressing Course in Nizampura"
+    status: salon-statement
+    evidence:
+      - {source: "post:Dg4XRV_s3tY", quote: "Introducing our 2-Month Professional Hairdressing Course"}
+    used_in:
+      - {file: "content/pillar-best-salon-in-vadodara.md", phrase: "2-Month Professional Hairdressing Course"}
+      - {file: "content/supporting/05-hairdressing-course-in-vadodara.md", phrase: "2-Month Professional Hairdressing Course"}
+
+  - id: C09
+    claim: "Course taught with '18+ years of industry experience' (academy's words)"
+    status: owner-confirm        # CONFLICT with C99: the academy bio says 14+ years
+    evidence:
+      - {source: "post:Dg4XRV_s3tY", quote: "18+ years of industry experience"}
+    used_in:
+      - {file: "content/pillar-best-salon-in-vadodara.md", phrase: "18+ years of industry experience"}
+      - {file: "content/supporting/05-hairdressing-course-in-vadodara.md", phrase: "18+ years of industry experience"}
+
+  - id: C10
+    claim: "Course curriculum as listed by the academy"
+    status: salon-statement
+    evidence:
+      - {source: "post:Dg4XRV_s3tY", quote: "Hair Colour Theory & Science"}
+      - {source: "post:Dg4XRV_s3tY", quote: "Global Colour, Highlights & Balayage"}
+      - {source: "post:Dg4XRV_s3tY", quote: "Practical Hands-on Salon Training"}
+    used_in:
+      - {file: "content/supporting/05-hairdressing-course-in-vadodara.md", phrase: "Hair colour theory and science"}
+      - {file: "content/supporting/05-hairdressing-course-in-vadodara.md", phrase: "Practical, hands-on salon training"}
+
+  - id: C11
+    claim: "Admissions announced as open"
+    status: salon-statement
+    evidence:
+      - {source: "post:Dg4XRV_s3tY", quote: "Admissions Open"}
+    used_in:
+      - {file: "content/supporting/05-hairdressing-course-in-vadodara.md", phrase: "Admissions are open"}
+
+  - id: C12
+    claim: "Hair botox benefits as the salon states them"
+    status: salon-statement
+    evidence:
+      - {source: "post:DgcZ_Z-TOtb", quote: "Reduces frizz"}
+      - {source: "post:DgcZ_Z-TOtb", quote: "Adds shine and softness"}
+      - {source: "post:DgcZ_Z-TOtb", quote: "Makes hair smoother and more manageable"}
+    used_in:
+      - {file: "content/supporting/02-hair-botox-in-vadodara.md", phrase: "reducing frizz, adding shine and softness, making hair smoother and more manageable"}
+
+  - id: C13
+    claim: "Curly haircut described as enhancing natural texture, volume and curl definition"
+    status: salon-statement
+    evidence:
+      - {source: "post:Dg_1PjaIisX", quote: "enhancing your natural texture, creating volume, defining every curl"}
+    used_in:
+      - {file: "content/supporting/04-curly-haircut-in-vadodara.md", phrase: "enhancing your natural texture, creating volume, defining every curl and giving your hair bounce"}
+
+  - id: C14
+    claim: "Festive & wedding-season makeup bookings open; reserve by DM"
+    status: owner-confirm        # bridal packages / trials NOT stated
+    evidence:
+      - {source: "post:Dghr52liKYu", quote: "Bookings are now OPEN for the festive & wedding season"}
+      - {source: "post:Dghr52liKYu", quote: "DM us to reserve your makeup appointment"}
+    used_in:
+      - {file: "content/supporting/03-wedding-makeup-in-vadodara.md", phrase: "has opened bookings for the festive and wedding season"}
+
+  - id: C15
+    claim: "Makeup looks: subtle, soft glam, natural, elegant"
+    status: salon-statement
+    evidence:
+      - {source: "post:Dghr52liKYu", quote: "#SubtleMakeup #SoftGlamMakeup #NaturalMakeup #ElegantMakeup"}
+      - {source: "post:Dghr52liKYu", quote: "a look that’s beautifully YOU"}
+    used_in:
+      - {file: "content/supporting/03-wedding-makeup-in-vadodara.md", phrase: "subtle, soft-glam, natural and elegant"}
+
+  - id: C16
+    claim: "Colour work shown: subtle highlights, rich brunette, cool tones, customised colours"
+    status: salon-statement
+    evidence:
+      - {source: "post:DgebBLEExQU", quote: "Subtle highlights, stunning impact"}
+      - {source: "post:Dgo4aDvTduU", quote: "Rich brunette shades"}
+      - {source: "post:DgHaVj2zz5H", quote: "soft, sophisticated cool tones"}
+      - {source: "post:Dgo4aDvTduU", quote: "Customized hair colours"}
+    used_in:
+      - {file: "content/supporting/01-balayage-in-vadodara.md", phrase: "subtle highlights, rich brunette dimension and cool-tone shades"}
+
+  - id: C17
+    claim: "Rate card, booking link and Google review link are on the salon's Linktree"
+    status: owner-confirm        # confirm the rate card is current and public
+    evidence:
+      - {source: "linktree", quote: "Check Our Rate Card"}
+      - {source: "linktree", quote: "Book Your Appointment"}
+      - {source: "linktree", quote: "Review Us On Google"}
+    used_in:
+      - {file: "content/pillar-best-salon-in-vadodara.md", phrase: "Rate card, booking and Google review links"}
+      - {file: "content/supporting/01-balayage-in-vadodara.md", phrase: "links its rate card from its Linktree"}
+
+  - id: C18
+    claim: "Academy Instagram handle @theshvetacademy"
+    status: salon-statement
+    evidence:
+      - {source: "post:Dg4XRV_s3tY", quote: "@theshvetacademy"}
+    used_in:
+      - {file: "content/pillar-best-salon-in-vadodara.md", phrase: "@theshvetacademy"}
+
+# ── Facts found but deliberately NOT used in the articles (unresolved) ──────────────────────────
+not_used:
+  - id: C99
+    claim: "Academy bio says '14+ years of experience' - conflicts with the '18+ years' in C09"
+    evidence:
+      - {source: "ig:theshvetacademy", quote: "14+ years of experience"}
+    action: "Owner to confirm which number is current; then fix C09 wording or drop the number."
+  - id: C98
+    claim: "Academy bio: 'Trained 22k+ student @L'O'rèal India' and 'Best technical educator in 2015, Paris,France'"
+    evidence:
+      - {source: "ig:theshvetacademy", quote: "Trained 22k+ student @L'O'rèal India"}
+      - {source: "ig:theshvetacademy", quote: "Best technical educator in 2015, Paris,France"}
+    action: "Strong E-E-A-T proof but unverified and unattributed to a named person. Use only after the owner supplies the educator's name and a source (certificate or event page)."
+  - id: C97
+    claim: "Instagram location pin 'The Shvet Salon' at 22.30293, 73.19746 (on post DbXIeW0zczi)"
+    evidence:
+      - {source: "post:DbXIeW0zczi", quote: "Award-Winning Matrix Hair Color Transformer 2026"}
+    action: "A map pin, not a street address. Owner to confirm the postal address and Google Maps pin."
+  - id: C96
+    claim: "Website https://shvetsalon.in/ appears as the academy's bio link"
+    evidence:
+      - {source: "ig:theshvetacademy", quote: "Learn & Master the art of #hairdressing"}
+    action: "Could not be fetched from this environment. Owner to confirm it is the live site."
+
+# Tokens that signal an award/number/brand claim. If one appears in an article, a claim above
+# must cover it for that same file (a used_in phrase containing the token).
+sensitive_tokens: ["Matrix", "Raaga", "Bangkok", "50,000", "finalists", "18+", "2-Month", "22k", "L'Oréal", "Paris"]
