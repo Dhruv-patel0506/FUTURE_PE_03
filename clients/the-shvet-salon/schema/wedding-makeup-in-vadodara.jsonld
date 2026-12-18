@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Wedding Makeup in Vadodara: How to Book, Prepare and Choose Your Look",
+      "description": "Wedding makeup in Vadodara made simple: look ideas, trial, booking timeline and what to ask. Reserve festive and wedding-season makeup in Nizampura.",
+      "keywords": "wedding makeup in Vadodara, bridal makeup in Vadodara, soft glam makeup, festive makeup in Vadodara, makeup trial before wedding",
+      "inLanguage": "en-IN",
+      "dateModified": "2026-12-18",
+      "author": {
+        "@type": "Organization",
+        "name": "The Shvet Salon & Academy"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Shvet Salon & Academy"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "wedding makeup in Vadodara"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How early should I book wedding makeup in Vadodara?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Book as soon as your date is fixed, because peak wedding and festive dates fill quickly. Reserve first, then plan your look and trial later. Ask what the booking includes and get the details in writing or in a message."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a makeup trial before my wedding?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A trial is strongly recommended if the artist offers one, because it lets you test the look, the timing and how it photographs. Ask whether a trial is available and what it includes when you reserve your date."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is soft glam makeup?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Soft glam is a polished, luminous finish with softly defined eyes and lips - more refined than natural makeup, less dramatic than full glam. It suits weddings, receptions and festive evenings. Bring photos so your artist can match the intensity you like."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I book wedding or festive makeup at The Shvet Salon?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The salon has opened festive and wedding-season bookings. Send a DM to @theshvetsalon on Instagram to reserve your appointment, or call 79-84804559. Share your date, the event and reference photos so the team can plan with you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I bring to my makeup appointment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bring reference photos, a picture of your outfit, your jewellery or dupatta ideas, any allergy information and your preferred skincare. For a trial, wear a similar neckline. Arrive on time with clean, dry skin unless your artist advises otherwise."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does wedding makeup cost in Vadodara?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Prices depend on the look, number of functions, timing, travel and what is included. Ask for the rate card and a written estimate before you confirm. The Shvet Salon links its rate card on its Linktree; DM or call for a personalised quote. ---"
+          }
+        }
+      ]
+    }
+  ]
+}

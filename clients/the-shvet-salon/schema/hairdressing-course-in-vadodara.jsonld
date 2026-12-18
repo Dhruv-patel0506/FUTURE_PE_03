@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Hairdressing Course in Vadodara: What the 2-Month Course Covers",
+      "description": "Hairdressing course in Vadodara: what a 2-month professional course teaches, who it suits and what to ask before enrolling. Admissions at The Shvet Academy.",
+      "keywords": "hairdressing course in Vadodara, hair academy in Vadodara, hair stylist course, balayage course, hair colour course",
+      "inLanguage": "en-IN",
+      "dateModified": "2026-12-18",
+      "author": {
+        "@type": "Organization",
+        "name": "The Shvet Salon & Academy"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Shvet Salon & Academy"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "hairdressing course in Vadodara"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does the 2-Month Professional Hairdressing Course at The Shvet Academy cover?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "According to the academy, it covers professional haircutting, trending and contemporary cuts, hair colour theory and science, global colour, highlights and balayage, advanced colour techniques, modern styling and finishing, professional product knowledge and practical hands-on salon training."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is The Shvet Academy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Shvet Academy is in Nizampura, Vadodara, as part of The Shvet Salon & Academy. For exact directions and a visit, call 79-84804559 or message the academy on Instagram at @theshvetacademy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I apply for admission?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Admissions are announced as open. Call 79-84804559 or send a DM to @theshvetacademy on Instagram and ask about eligibility, fees, batch dates and what is included. It is a good idea to visit and meet the trainer before you decide."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the fees for the hairdressing course?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fees are not published in the academy's announcement, so we will not guess. Ask the academy directly for the current fee, what it includes, any kit costs and payment options, and request the answers in writing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will I get a certificate?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Certificate details are not stated in the academy's announcement. Ask what certificate is issued, by whom, and request a sample before you enrol, so you know exactly what you will receive."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this course suitable for beginners?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The academy describes the course as professional training for people who want to learn hairdressing and start their own professional journey. Ask about prerequisites and whether any prior experience is expected, so you are comfortable with the level. ---"
+          }
+        }
+      ]
+    }
+  ]
+}

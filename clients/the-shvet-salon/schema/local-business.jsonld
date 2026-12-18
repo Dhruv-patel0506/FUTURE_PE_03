@@ -1,0 +1,21 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HairSalon",
+  "name": "The Shvet Salon & Academy",
+  "description": "Unisex salon (hair, skin, makeup) with a hairdressing academy",
+  "telephone": "+917984804559",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Vadodara",
+    "addressRegion": "Gujarat",
+    "addressCountry": "IN"
+  },
+  "areaServed": {
+    "@type": "City",
+    "name": "Vadodara"
+  },
+  "sameAs": [
+    "https://www.instagram.com/theshvetsalon/",
+    "https://linktr.ee/theshvetsalon"
+  ]
+}
