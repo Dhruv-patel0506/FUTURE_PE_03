@@ -26,6 +26,7 @@ instagram_location_pin:                             # LEAD ONLY - a map pin on a
   lng: 73.197460
   source: "post:DbXIeW0zczi (research/evidence/source-snapshot-2026-12-18.json)"
   status: "unconfirmed - owner to confirm the postal address and Google Maps pin"
+  reverse_geocode_hint: "Nearest road per OpenStreetMap (2026-12-19): Kharivav Road, Nava Bazaar, Vadodara 390001 - a road, not the salon; area differs from published Nizampura. DO NOT publish."
 lead_stylist:                                       # REQUIRED for author bylines / Person schema (item A1)
   name: UNKNOWN
   role: UNKNOWN                                     # e.g. founder & lead colourist

@@ -199,12 +199,12 @@ not_used:
     claim: "Instagram location pin 'The Shvet Salon' at 22.30293, 73.19746 (on post DbXIeW0zczi)"
     evidence:
       - {source: "post:DbXIeW0zczi", quote: "Award-Winning Matrix Hair Color Transformer 2026"}
-    action: "A map pin, not a street address. Owner to confirm the postal address and Google Maps pin."
+    action: "A map pin, not a street address. Reverse geocode (OSM Nominatim, 2026-12-19) gave only the nearest road, Kharivav Road, Nava Bazaar, 390001 - not the salon's address and in a different area from Nizampura. Owner to confirm the postal address and Google Maps pin."
   - id: C96
     claim: "Website https://shvetsalon.in/ appears as the academy's bio link"
     evidence:
       - {source: "ig:theshvetacademy", quote: "Learn & Master the art of #hairdressing"}
-    action: "Could not be fetched from this environment. Owner to confirm it is the live site."
+    action: "Could not be fetched from this environment (retried 2026-12-19: gateway error). Owner to confirm it is the live site."
 
 # Tokens that signal an award/number/brand claim. If one appears in an article, a claim above
 # must cover it for that same file (a used_in phrase containing the token).
